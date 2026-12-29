@@ -15,17 +15,17 @@ main{user-select:none;-webkit-touch-callout:none}#help{line-height:1.7;text-alig
 <h2 id=otitle>対人戦</h2>
 <div id=enter><button class=gold id=makeRoom>部屋を作る</button><p>または</p><input id=pin inputmode=numeric maxlength=4 placeholder="4桁のコード"><button id=joinRoom>参加</button></div>
 <div hidden id=roomInfo>ルーム <b id=code></b>　<button id=copyRoom>コピー</button></div>
-<div hidden id=offerBox>
+<div hidden id=colorsNet><label>ホストの背色<input type=color id=hostBack value="#ffba24"></label><label>ゲストの背色<input type=color id=guestBack value="#197dfc"></label></div><div hidden id=offerBox>
 <label>対戦モード<select id=typeNet><option value=race>別々の箱で2分勝負</option><option value=shared>同じ箱で積み合い</option></select></label>
 <label id=kindRow>勝負の基準<select id=kindNet><option value=count>枚数</option><option value=height>高さ</option><option value=random>ランダム</option></select></label>
 <label>先取数<select id=winNet></select></label>
-<div hidden id=colorsNet><label>ホストの背色<input type=color id=hostBack value="#ffba24"></label><label>ゲストの背色<input type=color id=guestBack value="#197dfc"></label></div>
+
 <button class=gold id=sendOffer>このルールを提案</button></div>
 <p id=terms></p><p id=onote></p>
 <div hidden id=replyBox><button id=change>変更をお願いする</button> <button class=gold id=okNet>了承して開始</button></div>
 <button id=exitRoom>退出して戻る</button>
 </article></aside>
-<aside id=select><section><small>MAHJONG DROP</small><h1>牌つめ</h1><div style="font-size:11px;opacity:.65;text-align:center;margin:-4px 0 10px">v1.0.0</div><button id=openNet disabled>対人戦　／　オンラインで対戦する</button><div class=modes><div><small>1人用</small><button id=unlimited disabled><strong>とことん積み</strong>時間無制限。こぼすまでの枚数と高さに挑戦。<span id=longRecord>準備中…</span></button><button id=speed disabled><strong>2分チャレンジ</strong>2分間で何枚詰められる？<br>こぼれたら0枚に戻り、時間はそのまま。<br>2分間で最も多く積めた枚数が記録！<span id=speedRecord>準備中…</span></button></div><div><small>CPU戦</small><div class=setup><select id=metric aria-label="勝負の基準"><option value=count>枚数</option><option value=height>高さ</option><option value=random>ランダム</option></select><select id="raceWins" aria-label="別々の箱の先取数"><option value="1" >1勝先取</option><option value="2" >2勝先取</option><option value="3" selected>3勝先取</option><option value="4" >4勝先取</option><option value="5" >5勝先取</option><option value="6" >6勝先取</option><option value="7" >7勝先取</option><option value="8" >8勝先取</option><option value="9" >9勝先取</option><option value="10" >10勝先取</option></select></div><button class=cpu id=vs disabled><strong>別々の箱で2分勝負</strong>選んだ基準のベスト記録で対決。こぼれても時間は継続。</button><div class=setup><small>共有箱</small><select id="sharedWins" aria-label="共有箱の先取数"><option value="1" >1勝先取</option><option value="2" >2勝先取</option><option value="3" >3勝先取</option><option value="4" >4勝先取</option><option value="5" selected>5勝先取</option><option value="6" >6勝先取</option><option value="7" >7勝先取</option><option value="8" >8勝先取</option><option value="9" >9勝先取</option><option value="10" >10勝先取</option></select></div><button class=cpu id=together disabled><strong>同じ箱で積み合い</strong>1分で各10枚。双方達成ですぐ次の1分へ。こぼれたら落下枚数の多い側が負け。<span>未達成は負け ／ 背の色を選択可能</span></button></div></div><small>最初の牌を落とすとスタート</small></section></aside><div id=notice hidden role=status></div>
+<aside id=select><section><small>MAHJONG DROP</small><h1>牌つめ</h1><div style="font-size:11px;opacity:.65;text-align:center;margin:-4px 0 10px">v1.0.1</div><button id=openNet disabled>対人戦　／　オンラインで対戦する</button><div class=modes><div><small>1人用</small><button id=unlimited disabled><strong>とことん積み</strong>時間無制限。こぼすまでの枚数と高さに挑戦。<span id=longRecord>準備中…</span></button><button id=speed disabled><strong>2分チャレンジ</strong>2分間で何枚詰められる？<br>こぼれたら0枚に戻り、時間はそのまま。<br>2分間で最も多く積めた枚数が記録！<span id=speedRecord>準備中…</span></button></div><div><small>CPU戦</small><div class=setup><select id=metric aria-label="勝負の基準"><option value=count>枚数</option><option value=height>高さ</option><option value=random>ランダム</option></select><select id="raceWins" aria-label="別々の箱の先取数"><option value="1" >1勝先取</option><option value="2" >2勝先取</option><option value="3" selected>3勝先取</option><option value="4" >4勝先取</option><option value="5" >5勝先取</option><option value="6" >6勝先取</option><option value="7" >7勝先取</option><option value="8" >8勝先取</option><option value="9" >9勝先取</option><option value="10" >10勝先取</option></select></div><button class=cpu id=vs disabled><strong>別々の箱で2分勝負</strong>選んだ基準のベスト記録で対決。こぼれても時間は継続。</button><div class=setup><small>共有箱</small><select id="sharedWins" aria-label="共有箱の先取数"><option value="1" >1勝先取</option><option value="2" >2勝先取</option><option value="3" >3勝先取</option><option value="4" >4勝先取</option><option value="5" selected>5勝先取</option><option value="6" >6勝先取</option><option value="7" >7勝先取</option><option value="8" >8勝先取</option><option value="9" >9勝先取</option><option value="10" >10勝先取</option></select></div><button class=cpu id=together disabled><strong>同じ箱で積み合い</strong>1分で各10枚。双方達成ですぐ次の1分へ。こぼれたら落下枚数の多い側が負け。<span>未達成は負け ／ 背の色を選択可能</span></button></div></div><small>最初の牌を落とすとスタート</small></section></aside><div id=notice hidden role=status></div>
 <script>
 /*
  * Copyright (c) 2015 cannon.js Authors
@@ -3844,7 +3844,7 @@ function refN(n,p=''){return api.ref(api.database,'haitsumeRooms1/'+n.code+(p?'/
 function broken(n,msg){
  if(n!==onlineGame||n.broken)return
  n.broken=true;state='menu';clearPlan();$('panel').hidden=true;$('online').hidden=false
- for(const id of ['offerBox','replyBox','enter','roomInfo'])$(id).hidden=true
+ for(const id of ['offerBox','replyBox','enter','roomInfo','colorsNet'])$(id).hidden=true
  $('otitle').textContent='対戦を終了しました';$('terms').textContent='';note(msg)
 }
 function sendN(k,v){
@@ -3871,14 +3871,14 @@ $('openNet').onclick=()=>{
  savedColors=chosen.slice();$('select').hidden=true;$('online').hidden=false
  $('otitle').textContent='対人戦';$('terms').textContent='';$('pin').value=''
  $('enter').hidden=false
- for(const k of ['roomInfo','offerBox','replyBox'])$(k).hidden=true
+ for(const k of ['roomInfo','offerBox','replyBox','colorsNet'])$(k).hidden=true
  $('makeRoom').disabled=$('joinRoom').disabled=false
  note('合流後にホストがルールを提案します。')
 }
 $('exitRoom').onclick=leaveNet
 $('copyRoom').onclick=async()=>{try{await navigator.clipboard.writeText(onlineGame.code);$('copyRoom').textContent='コピー済み'}catch{$('copyRoom').textContent='手動でコピー'}}
 $('winNet').innerHTML=$('raceWins').innerHTML
-$('typeNet').onchange=()=>{let s=$('typeNet').value==='shared';$('kindRow').hidden=s;$('colorsNet').hidden=!s;$('winNet').value=s?'5':'3'}
+$('typeNet').onchange=()=>{let s=$('typeNet').value==='shared';$('kindRow').hidden=s;$('winNet').value=s?'5':'3'}
 $('makeRoom').onclick=()=>enterOnline(true)
 $('joinRoom').onclick=()=>enterOnline(false)
 $('pin').onkeydown=e=>{if(e.key==='Enter')$('joinRoom').click()}
@@ -3908,6 +3908,13 @@ async function enterOnline(host){
  $('enter').hidden=true;$('roomInfo').hidden=false;$('code').textContent=n.code;$('copyRoom').textContent='コピー'
  $('otitle').textContent=host?'ホスト':'ゲスト'
  note(host?'コードを相手に伝えてください。':'合流しました。ホストの提案を待っています。')
+ function colorsReady(){
+ $('colorsNet').hidden=false;
+ $('hostBack').disabled=!host;$('guestBack').disabled=host;
+ const own=$(host?'hostBack':'guestBack');
+ own.onchange=()=>sendN('color',own.value);
+ sendN('color',own.value);
+ }
  function watch(path,cb,raw=false){
  n.off.push(api.onValue(refN(n,path),s=>{
  if(onlineGame!==n||n.broken)return
@@ -3916,12 +3923,15 @@ async function enterOnline(host){
  try{cb(JSON.parse(s.val()))}catch(e){console.error(e);broken(n,'対戦データを読み込めませんでした。')}
  },()=>broken(n,'部屋が閉じられました。')))
  }
+ $('hostBack').value='#ffba24';$('guestBack').value='#197dfc';
+ watch((host?'g':'h')+'/color',v=>{if(/^#[0-9a-f]{6}$/i.test(v))$(host?'guestBack':'hostBack').value=v});
+ if(!host)colorsReady();
  watch('host',x=>{if(!x)broken(n,'ホストが退出しました。')},true)
  if(host){
- watch('guest',x=>{if(!x||n.paired)return;n.paired=true;$('typeNet').value='race';$('typeNet').onchange();$('offerBox').hidden=false;note('ゲストが参加しました。ルールを決めてください。')},true)
+ watch('guest',x=>{if(!x||n.paired)return;n.paired=true;colorsReady();$('typeNet').value='race';$('typeNet').onchange();$('offerBox').hidden=false;note('ゲストが参加しました。ルールを決めてください。')},true)
  watch('g/left',x=>{if(x)broken(n,'ゲストが退出しました。')},true)
  watch('g/reply',v=>{if(!n.offer||v.key!==n.offer.key||n.accepted)return
- if(v.ok){n.accepted=true;launchRound(n,1)}else{$('offerBox').hidden=false;note('変更の希望がありました。再提案してください。')}})
+ if(v.ok&&/^#[0-9a-f]{6}$/i.test(v.color)&& (n.offer.mode!=='shared'||v.color!==n.offer.colors[0])){n.offer.colors[1]=v.color;n.accepted=true;launchRound(n,1)}else{$('hostBack').disabled=false;$('offerBox').hidden=false;note('変更の希望がありました。再提案してください。')}})
  watch('g/input',v=>guestDrop(n,v))
  }else{
  watch('h/offer',v=>{
@@ -3945,14 +3955,14 @@ async function enterOnline(host){
  }
 }
 function validOffer(v){return ['race','shared'].includes(v.mode)&&['count','height','random'].includes(v.goal)&&Number.isInteger(v.wins)&&v.wins>=1&&v.wins<=10&&v.colors.length===2&&v.colors.every(c=>/^#[0-9a-f]{6}$/i.test(c))}
-function describe(v){return (v.mode==='shared'?'共有箱 ／ 1分ごとに各10枚\nこぼれた牌が多い側が負け。同数は引き分け。\nホスト '+v.colors[0]+'　ゲスト '+v.colors[1]:'別々の箱 ／ 2分間の'+({count:'最多枚数',height:'最高到達点',random:'ランダム（試合ごとに抽選）'})[v.goal])+'\n'+v.wins+'勝先取'}
+function describe(v){return (v.mode==='shared'?'共有箱 ／ 1分ごとに各10枚\nこぼれた牌が多い側が負け。同数は引き分け。\n背色は各自で選択':'別々の箱 ／ 2分間の'+({count:'最多枚数',height:'最高到達点',random:'ランダム（試合ごとに抽選）'})[v.goal])+'\n'+v.wins+'勝先取'}
 $('sendOffer').onclick=()=>{
  const n=onlineGame
  const v={mode:$('typeNet').value,goal:$('kindNet').value,wins:+$('winNet').value,colors:[$('hostBack').value,$('guestBack').value],key:Date.now()}
- if(v.mode==='shared'&&v.colors[0]===v.colors[1])return note('2人の背色を別々にしてください。')
- n.offer=v;$('offerBox').hidden=true;$('terms').textContent=describe(v);note('ゲストの了承を待っています。');sendN('offer',v)
+ 
+ n.offer=v;$('hostBack').disabled=true;$('offerBox').hidden=true;$('terms').textContent=describe(v);note('ゲストの了承を待っています。');sendN('offer',v)
 }
-function reply(ok){const n=onlineGame;n.accepted=ok;$('replyBox').hidden=true;note(ok?'了承しました。開始を待っています。':'再提案を待っています。');sendN('reply',{key:n.offer.key,ok})}
+function reply(ok){const n=onlineGame;const color=$('guestBack').value;if(ok&&n.offer.mode==='shared'&&color===n.offer.colors[0])return note('ホストと異なる背色を選んでください。');if(ok){n.offer.colors[1]=color;$('guestBack').disabled=true;}n.accepted=ok;$('replyBox').hidden=true;note(ok?'了承しました。開始を待っています。':'再提案を待っています。');sendN('reply',{key:n.offer.key,ok,color})}
 $('change').onclick=()=>reply(false);$('okNet').onclick=()=>reply(true)
 function launchRound(n,id){
  const m={id,key:n.offer.key,at:nt()+3500,goal:n.offer.goal==='random'?(Math.random()<.5?'count':'height'):n.offer.goal}
